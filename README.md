@@ -1,16 +1,6 @@
 
 # 💸 FinAgent – AI-Powered Financial Intelligence Assistant
 
-<p align="center">
-  <b>Making financial decisions smarter with Artificial Intelligence.</b>
-</p>
-
-<p align="center">
-  ![Status](https://img.shields.io/badge/Status-In%20Development-orange)
-  ![Domain](https://img.shields.io/badge/Domain-AI%20%7C%20FinTech-blue)
-  ![Focus](https://img.shields.io/badge/Focus-Generative%20AI-purple)
-</p>
-
 ## 🚀 About the Project
 
 **FinAgent** is an AI-powered financial intelligence assistant designed to simplify personal finance management through intelligent data analysis, automation, and personalized financial insights.
